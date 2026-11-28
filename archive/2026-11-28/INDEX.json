@@ -1,0 +1,65 @@
+{
+  "schema": "zanistarast.archive-index.v1",
+  "repository": "veysieken000-ctrl/zanistarast-simulations",
+  "source_commit": "39db7bc9009fd23e8fc6816cd364e79cd61b1e6f",
+  "created_on": "2026-11-28",
+  "classification": "PREVIOUS_PUBLIC_EDITION",
+  "classification_does_not_assert_falsity": true,
+  "source_files": [
+    {
+      "path": "README.md",
+      "git_blob": "4720c6f4fb252685daac46afb0354589e4a08f31",
+      "mode": "100644"
+    },
+    {
+      "path": "datasets/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/KURUCU_KANONIK_EHAD_TEK_YEK_2026-10-16.md",
+      "git_blob": "312510036f6c6516468296019b9dff2e489e74a8",
+      "mode": "100644"
+    },
+    {
+      "path": "engine/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "engine/evaluator.js",
+      "git_blob": "3da2e598c9f08014396a73922bc29dcb19829185",
+      "mode": "100644"
+    },
+    {
+      "path": "engine/metrics.js",
+      "git_blob": "431ca11040eba34a8c4abd5088a68d87c7895f72",
+      "mode": "100644"
+    },
+    {
+      "path": "engine/report.js",
+      "git_blob": "6265ad04eafa59512363c2d60c6da3e77582ffb9",
+      "mode": "100644"
+    },
+    {
+      "path": "engine/simulation_engine.js",
+      "git_blob": "624e59304bfc824d9aaf7832fbd1967383a6cee1",
+      "mode": "100644"
+    },
+    {
+      "path": "reports/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "scenarios/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    }
+  ]
+}
