@@ -34,5 +34,12 @@
   "legacy_index": "archive/2026-11-28/INDEX.json",
   "legacy_classification": "PREVIOUS_PUBLIC_EDITION_NOT_CURRENT_RELEASE; archival status does not by itself mean scientific falsity",
   "journal_acceptance_implied": false,
-  "automatic_model_training_implied": false
+  "automatic_model_training_implied": false,
+  "epistemology_context": {
+    "version": "zanabun-rasterast-2026-12-12-r01",
+    "data": "ZANABUN-CONTEXT.json",
+    "guide": "docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md",
+    "second_knower_meaning": "truth_counterpart",
+    "two_human_approval_requirement": false
+  }
 }
